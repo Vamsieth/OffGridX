@@ -1,0 +1,7 @@
+.env
+.vscode/
+.cursor/
+node_modules/
+
+BLE_DEBUGGING_GUIDE.md
+EXPO_BLE_SETUP.md
